@@ -1,0 +1,75 @@
+# Generated results and outputs
+results/
+logs/
+models/
+
+# Data files
+data/
+*.csv
+*.tsv
+*.json
+*.h5
+*.pkl
+*.pickle
+
+# Generated reports and tables
+selected_32_features_table*
+*.html
+*.tex
+*.txt
+roc_analysis_results.csv
+multiclass_roc_curves.png
+*_feature_rankings.csv
+*_results.csv
+
+# Python environment
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Model files
+*.h5
+*.model
+*.weights
+
+# Temporary files
+*.tmp
+*.temp
+*.log
